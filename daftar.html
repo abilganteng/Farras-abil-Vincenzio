@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"
+    <title>Daftar Anggota Teras Literasi </title>
+</head>
+<body>
+    <nav class ="navbar">
+        <a href="index.html" class="nav-item">Beranda</a> 
+        <a href="koleksi.html" class="nav-item">Koleksi Buku</a>
+        <a href="daftar.html" class="nav-item">Daftar Anggota</a>
+
+    </nav>
+
+    <div class ="container">
+        <h1>Formulir Pendaftaran Angota</h1>
+        <p class ="deskripsi">lengkapi data di bawah ini untuk mendapatkan kartu anggota digital.</p>
+
+        <!-- Tag Form -->
+        <form action="#" method="post" class="form-pendaftaran">
+
+            <div class="input-grup">
+                <label>Nama Lengkap:</label><br>
+
+                <input type="text" class="input-control" placeholder="Masukkan nama sesuai KTP" required>
+
+            </div>
+
+            <div class="input-grup">
+                <label>Email:</label><br>
+                <input type="Email" class="input-control" placeholder="contohnya123@gmail.com" required>
+            </div>
+
+            <div class="input-grup">
+                <label>Pilih Type Keanggotaan:</label><br>
+                <select class="input-control">
+                    <option>Siswa/Siswi</option>
+                    <option>Umum</option>
+                    <optio>Peneliti</optio>
+                </select>
+            </div>
+            <div class="input-grup">
+                <label>Alasan Bergabung:</label><br>
+                <textarea class="input-control" rows="4"></textarea>
+
+            </div>
+
+            <!--Tag Button-->
+            <button type="submit" class="btn-kirim">Daftar Sekarang</button> 
+        </form>
+            
+    </div>
+</body>
+</html>
